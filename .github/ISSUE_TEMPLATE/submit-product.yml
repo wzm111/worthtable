@@ -5,8 +5,9 @@ body:
   - type: markdown
     attributes:
       value: |
-        Every material claim requires a dated official primary source URL.
-        Include the date you checked each source (YYYY-MM-DD) and link directly to the relevant page.
+        **Editorial Quality Gate:** Every material claim requires a dated official primary source URL (YYYY-MM-DD).
+        Low-authority, thin affiliate, promotional-only, or unverifiable submissions will be declined.
+        Submissions passing initial verification are compiled for final human editorial approval before publication.
   - type: input
     id: product_name
     attributes:
