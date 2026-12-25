@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: WorthTable
+    url: https://worthtable.com
+    about: Browse independent buying guides and product comparisons.
+  - name: Free GEO Checker
+    url: https://worthtable.com/tools/geo-checker/
+    about: Check how AI crawlers can discover and read a public page.
+  - name: Open Data & Badge API Docs
+    url: https://worthtable.com/developers/
+    about: Read public catalog.json, facts.json, llms.txt, and badge SVG documentation.

@@ -1,0 +1,38 @@
+name: "Report Outdated Spec / Fact Correction"
+description: Flag a claim that has changed or needs correction in a WorthTable guide.
+labels: ["fact-correction"]
+body:
+  - type: input
+    id: guide_url
+    attributes:
+      label: WorthTable guide URL
+      placeholder: https://worthtable.com/p/example/
+    validations:
+      required: true
+  - type: input
+    id: product
+    attributes:
+      label: Product or service name
+    validations:
+      required: true
+  - type: textarea
+    id: outdated_claim
+    attributes:
+      label: Outdated claim
+      description: Quote the claim as it appears in the guide. Include its section or table row if known.
+    validations:
+      required: true
+  - type: textarea
+    id: updated_value
+    attributes:
+      label: Corrected value
+      description: Provide the replacement, applicable plan or region, and the date you verified it (YYYY-MM-DD).
+    validations:
+      required: true
+  - type: input
+    id: evidence_url
+    attributes:
+      label: Official primary source URL
+      description: Link directly to the official page that supports this correction.
+    validations:
+      required: true

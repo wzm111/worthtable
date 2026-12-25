@@ -1,0 +1,51 @@
+name: "Submit Product / Service to WorthTable"
+description: Suggest a product or service for editorial review.
+labels: ["catalog-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Every material claim requires a dated official primary source URL.
+        Include the date you checked each source (YYYY-MM-DD) and link directly to the relevant page.
+  - type: input
+    id: product_name
+    attributes:
+      label: Product or service name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official product URL
+      placeholder: https://example.com/product
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: Developer Tools / SaaS / Travel eSIM / Payments
+    validations:
+      required: true
+  - type: textarea
+    id: pricing
+    attributes:
+      label: Pricing and source
+      description: Include currency, region, billing period, official URL and date checked. Say if prices are unpublished.
+    validations:
+      required: true
+  - type: textarea
+    id: key_facts
+    attributes:
+      label: Key facts and sources
+      description: List one verifiable fact per line with its official source URL and date checked.
+      placeholder: Pro plan $20/mo — https://example.com/pricing — YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: disclosure
+    attributes:
+      label: Disclosure
+      description: Describe any employment, ownership, sponsorship or affiliate relationship. Write “None” if none applies.
+    validations:
+      required: true
