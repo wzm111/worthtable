@@ -1,5 +1,6 @@
 # WorthTable — Open Verified Product Specs, Datasets & Free GEO/AEO Workbench
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648854.svg)](https://doi.org/10.5281/zenodo.25648854)
 [![WorthTable GEO Score](https://worthtable.com/api/badge.svg?url=https%3A%2F%2Fworthtable.com%2F)](https://worthtable.com/tools/geo-checker/#url=https%3A%2F%2Fworthtable.com%2F)
 [![Stripe GEO Score](https://worthtable.com/api/badge.svg?url=https%3A%2F%2Fstripe.com%2F)](https://worthtable.com/tools/geo-checker/#url=https%3A%2F%2Fstripe.com%2F)
 [![Supabase GEO Score](https://worthtable.com/api/badge.svg?url=https%3A%2F%2Fsupabase.com%2F)](https://worthtable.com/tools/geo-checker/#url=https%3A%2F%2Fsupabase.com%2F)
@@ -33,7 +34,7 @@ Empirical edge scan of **50 major global tech homepages** (AI Labs, Developer To
 
 - **JSON**: [`datasets/2027-top50-ai-readiness.json`](datasets/2027-top50-ai-readiness.json) (Live CORS endpoint: https://worthtable.com/reports/ai-readiness-2027/data.json)
 - **CSV**: [`datasets/2027-top50-ai-readiness.csv`](datasets/2027-top50-ai-readiness.csv) (Live CORS endpoint: https://worthtable.com/reports/ai-readiness-2027/data.csv)
-- **Open Dataset Mirrors**: [Hugging Face Datasets](https://huggingface.co/datasets/wzm124/ai-readiness-benchmarks-2027) · [Kaggle Datasets](https://www.kaggle.com/datasets/jammywang0124/2027-global-top-50-and-china-top-30-ai-readiness) · [GitHub Release v2027.1](https://github.com/wzm111/worthtable/releases/tag/v2027.1)
+- **Open Dataset Mirrors**: [Zenodo DOI (`10.5281/zenodo.25648854`)](https://doi.org/10.5281/zenodo.25648854) · [Hugging Face Datasets](https://huggingface.co/datasets/wzm124/ai-readiness-benchmarks-2027) · [Kaggle Datasets](https://www.kaggle.com/datasets/jammywang0124/2027-global-top-50-and-china-top-30-ai-readiness) · [GitHub Release v2027.1](https://github.com/wzm111/worthtable/releases/tag/v2027.1)
 - **Citation**: See [`CITATION.cff`](CITATION.cff) (or click **"Cite this repository"** in the GitHub sidebar).
 
 ### Key Empirical Findings (2026-12-26)

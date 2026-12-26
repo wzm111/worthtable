@@ -8,6 +8,7 @@ authors:
 version: "2027.1"
 date-released: "2026-12-26"
 license: "CC-BY-4.0"
+doi: "10.5281/zenodo.25648854"
 url: "https://worthtable.com/reports/ai-readiness-2027/"
 repository-code: "https://github.com/wzm111/worthtable"
 keywords:
