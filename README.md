@@ -42,6 +42,50 @@ Empirical edge scan of **50 major global tech homepages** (AI Labs, Developer To
 - **Confirmed `Markdown for Agents`**: **13/50 (26%)** return genuine `Content-Type: text/markdown` on live `Accept: text/markdown` negotiation (excluding `Vary: Accept` HTML false positives).
 - **`Content-Signal` Header/Robots Adoption**: **8/50 (16%)**.
 
+### 2027 China Top 30 AI & Tech Websites Benchmark (`CC-BY-4.0`)
+- **Report**: https://worthtable.com/reports/cn-ai-readiness-2027/ ([中文实测报告](https://worthtable.com/zh/reports/cn-ai-readiness-2027/))
+- **JSON**: [`datasets/2027-cn-top30-ai-readiness.json`](datasets/2027-cn-top30-ai-readiness.json) (Live CORS: https://worthtable.com/reports/cn-ai-readiness-2027/data.json)
+- **CSV**: [`datasets/2027-cn-top30-ai-readiness.csv`](datasets/2027-cn-top30-ai-readiness.csv) (Live CORS: https://worthtable.com/reports/cn-ai-readiness-2027/data.csv)
+- **Headline Gap vs. Global Top 50 (2026-12-26)**: Median score **60/100** vs. **83/100** (-23 pts); verified `/llms.txt` **23%** (7/30) vs. **56%** (28/50); JSON-LD **30%** vs. **60%**; Markdown-for-Agents **0%** vs. **26%**; **37% (11/30)** serve empty client-side SPA shells (including 7/10 Chinese AI lab homepages).
+
+<details>
+<summary><strong>View Full 2027 China Top 30 AI & Tech Leaderboard (Static Snapshot · 2026-12-26)</strong></summary>
+
+| # | Website | Sector | Score | `/llms.txt` | Static Tokens | JSON-LD | AI Search | CN Bots | Live Check |
+|---:|---|---|---:|:---:|---:|---:|:---:|:---:|:---:|
+| 1 | [PingCAP (TiDB)](https://www.pingcap.com/) | `cn_cloud_dev` | **98** (A) | Yes | 1362 | 2 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.pingcap.com%2F) |
+| 2 | [Sealos](https://sealos.run/) | `cn_cloud_dev` | **94** (A) | Yes | 1976 | 1 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fsealos.run%2F) |
+| 3 | [Dify](https://dify.ai/) | `cn_cloud_dev` | **88** (B) | Yes | 737 | 3 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fdify.ai%2F) |
+| 4 | [SiliconFlow (硅基流动)](https://siliconflow.cn/) | `cn_ai_labs` | **87** (B) | Yes | 929 | 2 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fsiliconflow.cn%2F) |
+| 5 | [MiniMax](https://www.minimaxi.com/) | `cn_ai_labs` | **84** (B) | No | 447 | 1 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.minimaxi.com%2F) |
+| 6 | [Gitee (码云)](https://gitee.com/) | `cn_cloud_dev` | **82** (B) | Yes | 1797 | 1 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fgitee.com%2F) |
+| 7 | [CSDN](https://www.csdn.net/) | `cn_tech_community` | **81** (B) | No | 3244 | 1 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.csdn.net%2F) |
+| 8 | [华为云](https://www.huaweicloud.com/) | `cn_cloud_dev` | **74** (C) | No | 4000 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.huaweicloud.com%2F) |
+| 9 | [Apifox](https://apifox.com/) | `cn_cloud_dev` | **72** (C) | No | 1834 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fapifox.com%2F) |
+| 10 | [阿里云](https://www.aliyun.com/) | `cn_cloud_dev` | **65** (C) | No | 2136 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.aliyun.com%2F) |
+| 11 | [SegmentFault 思否](https://segmentfault.com/) | `cn_tech_community` | **64** (C) | No | 1246 | 0 | — | — | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fsegmentfault.com%2F) |
+| 12 | [火山引擎](https://www.volcengine.com/) | `cn_cloud_dev` | **64** (C) | No | 1086 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.volcengine.com%2F) |
+| 13 | [智谱清言 (Zhipu AI)](https://www.zhipuai.cn/) | `cn_ai_labs` | **62** (C) | No | 869 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.zhipuai.cn%2F) |
+| 14 | [阮一峰的网络日志](https://www.ruanyifeng.com/blog/) | `cn_tech_community` | **60** (C) | No | 193 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.ruanyifeng.com%2Fblog%2F) |
+| 15 | [博客园 (CNBlogs)](https://www.cnblogs.com/) | `cn_tech_community` | **57** (C) | No | 1669 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.cnblogs.com%2F) |
+| 16 | [少数派 (sspai)](https://sspai.com/) | `cn_tech_community` | **48** (D) | No | 273 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fsspai.com%2F) |
+| 17 | [DeepSeek](https://www.deepseek.com/) | `cn_ai_labs` | **45** (D) | No | 53 (SPA) | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.deepseek.com%2F) |
+| 18 | [稀土掘金](https://juejin.cn/) | `cn_tech_community` | **38** (D) | No | 0 (SPA) | 1 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fjuejin.cn%2F) |
+| 19 | [腾讯云](https://cloud.tencent.com/) | `cn_cloud_dev` | **36** (D) | No | 31 (SPA) | 0 | 13/13 | 3/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fcloud.tencent.com%2F) |
+| 20 | [开源中国 (OSChina)](https://www.oschina.net/) | `cn_tech_community` | **32** (D) | Yes | 0 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.oschina.net%2F) |
+| 21 | [Kimi (月之暗面)](https://www.kimi.com/) | `cn_ai_labs` | **30** (D) | No | 0 (SPA) | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.kimi.com%2F) |
+| 22 | [飞书开放平台](https://open.feishu.cn/) | `cn_cloud_dev` | **29** (D) | Yes | 0 (SPA) | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fopen.feishu.cn%2F) |
+| 23 | [腾讯元宝](https://yuanbao.tencent.com/) | `cn_ai_labs` | **27** (D) | No | 12 (SPA) | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fyuanbao.tencent.com%2F) |
+| 24 | [语雀 (Yuque)](https://www.yuque.com/) | `cn_tech_community` | **27** (D) | No | 0 (SPA) | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.yuque.com%2F) |
+| 25 | [豆包 (Doubao)](https://www.doubao.com/) | `cn_ai_labs` | **25** (D) | No | 0 (SPA) | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.doubao.com%2F) |
+| 26 | [通义千问 (Qwen)](https://qwen.ai/) | `cn_ai_labs` | **25** (D) | No | 0 (SPA) | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fqwen.ai%2F) |
+| 27 | [阶跃星辰 (StepFun)](https://www.stepfun.com/) | `cn_ai_labs` | **25** (D) | No | 0 (SPA) | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.stepfun.com%2F) |
+| 28 | [V2EX](https://www.v2ex.com/) | `cn_tech_community` | — (waf_blocked) | No | 0 | 0 | 13/13 | 4/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.v2ex.com%2F) |
+| 29 | [文心一言](https://yiyan.baidu.com/) | `cn_ai_labs` | — (restricted) | No | 0 (SPA) | 1 | 0/13 | 0/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fyiyan.baidu.com%2F) |
+| 30 | [知乎](https://www.zhihu.com/) | `cn_tech_community` | — (unavailable) | No | 45 | 0 | 0/13 | 1/4 | [复测](https://worthtable.com/zh/tools/geo-checker/#url=https%3A%2F%2Fwww.zhihu.com%2F) |
+
+</details>
+
 ### Ready-to-Use Starter Templates
 - [`templates/robots-allow-ai-search.txt`](templates/robots-allow-ai-search.txt) — Allow AI search & citation bots while protecting private routes
 - [`templates/robots-split-search-vs-training.txt`](templates/robots-split-search-vs-training.txt) — Allow AI search/retrieval, opt out of foundation-model training (`Content-Signal` included)
@@ -134,6 +178,7 @@ Every published specification on WorthTable requires a verifiable, dated first-p
 - **免费 `/llms.txt` 专项检测与生成器**：https://worthtable.com/zh/tools/llms-txt-checker/
 - **免费 25 爬虫 `robots.txt` 专项检测**：https://worthtable.com/zh/tools/ai-crawler-checker/
 - **2027 全球 Top 50 科技官网 AI 可读性实测报告**：https://worthtable.com/zh/reports/ai-readiness-2027/
+- **2027 中国 Top 30 AI 与科技官网实测报告**：https://worthtable.com/zh/reports/cn-ai-readiness-2027/
 - **开放只读数据接口与徽章文档**：https://worthtable.com/zh/developers/
 - **申请收录新产品 / 工具**：[提交产品收录表单](https://github.com/wzm111/worthtable/issues/new?template=submit-product.yml)
 - **反馈价格变动或参数勘误**：[提交事实纠错表单](https://github.com/wzm111/worthtable/issues/new?template=report-correction.yml)
