@@ -33,6 +33,7 @@ Empirical edge scan of **50 major global tech homepages** (AI Labs, Developer To
 
 - **JSON**: [`datasets/2027-top50-ai-readiness.json`](datasets/2027-top50-ai-readiness.json) (Live CORS endpoint: https://worthtable.com/reports/ai-readiness-2027/data.json)
 - **CSV**: [`datasets/2027-top50-ai-readiness.csv`](datasets/2027-top50-ai-readiness.csv) (Live CORS endpoint: https://worthtable.com/reports/ai-readiness-2027/data.csv)
+- **Open Dataset Mirrors**: [Hugging Face Datasets](https://huggingface.co/datasets/wzm124/ai-readiness-benchmarks-2027) · [Kaggle Datasets](https://www.kaggle.com/datasets/jammywang0124/2027-global-top-50-and-china-top-30-ai-readiness) · [GitHub Release v2027.1](https://github.com/wzm111/worthtable/releases/tag/v2027.1)
 - **Citation**: See [`CITATION.cff`](CITATION.cff) (or click **"Cite this repository"** in the GitHub sidebar).
 
 ### Key Empirical Findings (2026-12-26)
