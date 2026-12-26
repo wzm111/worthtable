@@ -1,0 +1,43 @@
+# WorthTable Starter Template: Allow AI Search & Classic Search, Block Private Paths
+# RFC 9309 compliant — always keep your existing User-agent: * Disallow rules intact.
+# Test your live robots.txt at: https://worthtable.com/tools/ai-crawler-checker/
+
+User-agent: *
+Allow: /
+# Keep your private/admin/account paths below:
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+# Explicit AI search & citation crawlers (allowed for discovery & citations)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+Sitemap: https://example.com/sitemap.xml

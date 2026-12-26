@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you cite the WorthTable 2027 Global Top 50 Tech Websites AI Readiness Benchmark or dataset, please cite it using the metadata below."
+type: dataset
+title: "2027 Global Top 50 Tech Websites AI Readiness (GEO / AEO) Benchmark Dataset"
+authors:
+  - name: "WorthTable Editorial & Engineering Desk"
+    website: "https://worthtable.com/"
+version: "2027.1"
+date-released: "2026-12-26"
+license: "CC-BY-4.0"
+url: "https://worthtable.com/reports/ai-readiness-2027/"
+repository-code: "https://github.com/wzm111/worthtable"
+keywords:
+  - "GEO"
+  - "AEO"
+  - "Generative Engine Optimization"
+  - "Answer Engine Optimization"
+  - "llms.txt"
+  - "robots.txt"
+  - "RFC 9309"
+  - "AI crawlers"
+  - "Markdown for Agents"
+  - "JSON-LD"

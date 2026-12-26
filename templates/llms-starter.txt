@@ -1,0 +1,15 @@
+# Your Product Name
+
+> Concise one-sentence summary of what your product does, who it is for, and where official specs live.
+
+## Core Documentation
+- [Product Overview](https://example.com/): Main landing page with verified specs and summary.
+- [Documentation](https://example.com/docs/): API reference, setup guides, and technical architecture.
+- [Pricing & Plans](https://example.com/pricing/): Official plans, billing limits, and free-tier quotas.
+
+## Machine-Readable Endpoints
+- [Sitemap](https://example.com/sitemap.xml): Canonical indexable URLs.
+- [Changelog](https://example.com/changelog/): Dated release history and breaking changes.
+
+## Optional
+- [About & Contact](https://example.com/about/): Organization identity, editorial standards, and support email.

@@ -1,0 +1,68 @@
+# WorthTable Starter Template: Allow AI Search Citations, Opt Out of AI Model Training
+# RFC 9309 compliant — separates real-time search/retrieval crawlers from foundation-model training crawlers.
+# Verify all 25 global crawlers at: https://worthtable.com/tools/ai-crawler-checker/
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+# --- AI Search & User-Triggered Retrieval (ALLOW) ---
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /admin/
+Disallow: /account/
+Disallow: /api/
+
+# --- Foundation Model Training Crawlers (DISALLOW) ---
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+Sitemap: https://example.com/sitemap.xml
