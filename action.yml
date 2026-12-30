@@ -1,5 +1,5 @@
 name: "WorthTable AI Discovery Contract Check"
-description: "Zero-dependency pre-deploy & live CI gate for robots.txt AI search bots, llms.txt, noindex/nosnippet, Markdown negotiation, and RFC v0.2.0 agent-skills."
+description: "Zero-dependency CI check for AI search bots, llms.txt, noindex/nosnippet, Markdown negotiation & agent-skills."
 author: "WorthTable"
 branding:
   icon: "shield"
