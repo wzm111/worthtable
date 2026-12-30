@@ -1,0 +1,81 @@
+name: "WorthTable AI Discovery Contract Check"
+description: "Zero-dependency pre-deploy & live CI gate for robots.txt AI search bots, llms.txt, noindex/nosnippet, Markdown negotiation, and RFC v0.2.0 agent-skills."
+author: "WorthTable"
+branding:
+  icon: "shield"
+  color: "green"
+
+inputs:
+  url:
+    description: "Live public URL to audit (e.g. https://example.com/). Provide either url or dir."
+    required: false
+    default: ""
+  dir:
+    description: "Local static build directory to audit offline before deploy (e.g. ./dist or ./public). Provide either url or dir."
+    required: false
+    default: ""
+  fail-on-noindex:
+    description: "Fail the workflow if noindex is detected in meta tags or X-Robots-Tag."
+    required: false
+    default: "true"
+  fail-on-nosnippet:
+    description: "Fail the workflow if nosnippet or max-snippet:0 is detected."
+    required: false
+    default: "true"
+  fail-on-blocked-ai-search:
+    description: "Fail the workflow if robots.txt blocks core AI/web search bots (OAI-SearchBot, PerplexityBot, Claude-SearchBot, Googlebot)."
+    required: false
+    default: "true"
+  require-llms-txt:
+    description: "Fail the workflow if /llms.txt is missing, invalid HTML, or exceeds max-llms-tokens."
+    required: false
+    default: "false"
+  require-markdown-negotiation:
+    description: "Live URL mode only: fail if Accept: text/markdown does not return text/markdown."
+    required: false
+    default: "false"
+  require-agent-skills:
+    description: "Fail if /.well-known/agent-skills/index.json is missing, invalid, or fails SHA-256 digest verification."
+    required: false
+    default: "false"
+  max-llms-tokens:
+    description: "Maximum approximate token budget allowed for /llms.txt before warning/failing."
+    required: false
+    default: "50000"
+  timeout-ms:
+    description: "HTTP request timeout in milliseconds for live URL checks."
+    required: false
+    default: "10000"
+
+outputs:
+  passed:
+    description: "Whether all enabled contract gates passed ('true' or 'false')."
+    value: ${{ steps.run-check.outputs.passed }}
+  failures-count:
+    description: "Number of failed required checks."
+    value: ${{ steps.run-check.outputs.failures_count }}
+  warnings-count:
+    description: "Number of advisory warnings."
+    value: ${{ steps.run-check.outputs.warnings_count }}
+  report-json:
+    description: "Compact JSON summary of the contract audit."
+    value: ${{ steps.run-check.outputs.report_json }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Run WorthTable AI Discovery Contract Check
+      id: run-check
+      shell: bash
+      env:
+        INPUT_URL: ${{ inputs.url }}
+        INPUT_DIR: ${{ inputs.dir }}
+        INPUT_FAIL_ON_NOINDEX: ${{ inputs.fail-on-noindex }}
+        INPUT_FAIL_ON_NOSNIPPET: ${{ inputs.fail-on-nosnippet }}
+        INPUT_FAIL_ON_BLOCKED_AI_SEARCH: ${{ inputs.fail-on-blocked-ai-search }}
+        INPUT_REQUIRE_LLMS_TXT: ${{ inputs.require-llms-txt }}
+        INPUT_REQUIRE_MARKDOWN_NEGOTIATION: ${{ inputs.require-markdown-negotiation }}
+        INPUT_REQUIRE_AGENT_SKILLS: ${{ inputs.require-agent-skills }}
+        INPUT_MAX_LLMS_TOKENS: ${{ inputs.max-llms-tokens }}
+        INPUT_TIMEOUT_MS: ${{ inputs.timeout-ms }}
+      run: node "${GITHUB_ACTION_PATH}/action/check.mjs"

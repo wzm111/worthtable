@@ -9,7 +9,60 @@ Official public community, open benchmark datasets (`CC-BY-4.0`), starter templa
 
 WorthTable publishes bilingual (EN / ZH) buying guides, side-by-side comparison matrices, empirical AI-readiness benchmarks, and a free edge-powered **GEO / AEO (Generative & Answer Engine Optimization) Workbench** backed by dated primary official sources.
 
-> **Note:** This repository hosts open benchmark datasets, copy-paste `robots.txt` / `llms.txt` templates, public Issue forms, and open data documentation only. No registration or payment is required to use the online tools or open read-only endpoints.
+> **Note:** This repository hosts open benchmark datasets (`CC-BY-4.0`), a zero-dependency MIT **AI Discovery Contract GitHub Action / CLI**, an installable `worthtable-data` Agent Skill, copy-paste `robots.txt` / `llms.txt` templates, and public Issue forms. No registration or payment is required to use the online tools or open read-only endpoints.
+
+---
+
+## Pre-Deploy AI Discovery Contract GitHub Action (`MIT` · Zero Dependencies)
+
+Catch accidental `noindex` / `nosnippet`, blocked AI search crawlers (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`, `Googlebot`), invalid `/llms.txt`, broken JSON-LD, missing `Accept: text/markdown` negotiation, or tampered RFC v0.2.0 `agent-skills` SHA-256 digests right inside pull requests.
+
+Runs on Node 20+ with **zero npm dependencies** (~1 second per run).
+
+### Option A: Live URL Check (Post-Deploy or Staging)
+
+```yaml
+- name: AI Discovery Contract Check
+  uses: wzm111/worthtable@v1
+  with:
+    url: https://example.com/
+    fail-on-noindex: "true"
+    fail-on-nosnippet: "true"
+    fail-on-blocked-ai-search: "true"
+    require-llms-txt: "false"
+    require-markdown-negotiation: "false"
+    require-agent-skills: "false"
+```
+
+### Option B: Offline Static Build Check (`./dist` Pre-Deploy)
+
+```yaml
+- name: Pre-Deploy Static Build AI Contract Check
+  uses: wzm111/worthtable@v1
+  with:
+    dir: ./dist
+    fail-on-noindex: "true"
+    fail-on-nosnippet: "true"
+    fail-on-blocked-ai-search: "true"
+    require-llms-txt: "true"
+    require-agent-skills: "false"
+```
+
+You can also run the same zero-dependency script locally:
+
+```bash
+node action/check.mjs --url https://worthtable.com/ --require-llms-txt --require-markdown-negotiation --require-agent-skills
+node action/check.mjs --dir ./dist --require-llms-txt
+```
+
+## Installable Agent Skill (`worthtable-data`)
+
+Want Claude Code, Codex, Cursor, or another Agent Skills-compatible assistant to fetch dated product specs and SHA-256 verified CC-BY-4.0 AI readiness datasets directly?
+
+- Skill file: [`skills/worthtable-data/SKILL.md`](skills/worthtable-data/SKILL.md)
+- Live RFC v0.2.0 Discovery Index: https://worthtable.com/.well-known/agent-skills/index.json
+- Live RFC 9727 API Catalog: https://worthtable.com/.well-known/api-catalog
+- Live A2A Agent Card: https://worthtable.com/.well-known/agent-card.json
 
 ---
 
@@ -22,6 +75,7 @@ WorthTable publishes bilingual (EN / ZH) buying guides, side-by-side comparison 
 - **Free `/llms.txt` Validator & Generator**: https://worthtable.com/tools/llms-txt-checker/ ([中文版](https://worthtable.com/zh/tools/llms-txt-checker/))
 - **Free AI Crawler & `robots.txt` Checker (25 Bots)**: https://worthtable.com/tools/ai-crawler-checker/ ([中文版](https://worthtable.com/zh/tools/ai-crawler-checker/))
 - **2027 Global Top 50 Tech Websites AI Readiness Benchmark**: https://worthtable.com/reports/ai-readiness-2027/ ([中文实测报告](https://worthtable.com/zh/reports/ai-readiness-2027/))
+- **79-Site Domain AI Readiness Dossiers**: https://worthtable.com/reports/domains/ ([中文 79 站档案库](https://worthtable.com/zh/reports/domains/))
 - **Developers & Open Data Endpoints**: https://worthtable.com/developers/ ([中文文档](https://worthtable.com/zh/developers/))
   - `/catalog.json` · `/p/<slug>/facts.json` · `/reports/ai-readiness-2027/data.json` · `/reports/ai-readiness-2027/data.csv` · `/llms.txt` · `/zh/llms.txt` · `/llms-full.txt` · `/api/badge.svg`
 - **Public Revision Changelog**: https://worthtable.com/changelog/ ([中文变更日志](https://worthtable.com/zh/changelog/))
@@ -172,7 +226,7 @@ Every published specification on WorthTable requires a verifiable, dated first-p
 
 ## 中文说明
 
-本仓库为 **[WorthTable](https://worthtable.com/zh/)** 的官方公开社区、开放基准数据集（`CC-BY-4.0`）、配置模板与数据纠错仓库（不含核心服务源码）。
+本仓库为 **[WorthTable](https://worthtable.com/zh/)** 的官方公开社区、开放基准数据集（`CC-BY-4.0`）、零依赖 MIT **AI 发现契约检查 GitHub Action**（`uses: wzm111/worthtable@v1`）、可安装 Agent Skill（`skills/worthtable-data/SKILL.md`）、配置模板与数据纠错仓库（不含主站后端私有服务源码）。
 
 > **收录审核红线**：所有投稿均须经过**站点权威度与内容质量初审 + 人工终审**后方可发布。缺乏真实产品主体、无公开定价/文档、低权重或低质量推广站、纯软文及无法提供一手官网出处的投稿将**直接审核不通过**。
 
