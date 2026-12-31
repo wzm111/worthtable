@@ -1,19 +1,20 @@
-# WorthTable — Open Verified Product Specs, Datasets & Free GEO/AEO Workbench
+# WorthTable — Free, No-Login GEO & AEO Checker, `llms.txt` Validator, Open Datasets & CI Action
 
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-WorthTable%20AI%20Check%20v1-174d3c?logo=github)](https://github.com/marketplace/actions/worthtable-ai-discovery-contract-check)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648854.svg)](https://doi.org/10.5281/zenodo.25648854)
 [![WorthTable GEO Score](https://worthtable.com/api/badge.svg?url=https%3A%2F%2Fworthtable.com%2F)](https://worthtable.com/tools/geo-checker/#url=https%3A%2F%2Fworthtable.com%2F)
 [![Stripe GEO Score](https://worthtable.com/api/badge.svg?url=https%3A%2F%2Fstripe.com%2F)](https://worthtable.com/tools/geo-checker/#url=https%3A%2F%2Fstripe.com%2F)
 [![Supabase GEO Score](https://worthtable.com/api/badge.svg?url=https%3A%2F%2Fsupabase.com%2F)](https://worthtable.com/tools/geo-checker/#url=https%3A%2F%2Fsupabase.com%2F)
 
-Official public community, open benchmark datasets (`CC-BY-4.0`), starter templates, and fact-correction repository for **[WorthTable](https://worthtable.com/)**.
+Official public repository for **[WorthTable (`worthtable.com`)](https://worthtable.com/)** — a **100% free, no-login** bilingual (EN / 中文) **GEO / AEO (AI Search Readiness) Checker**, **`llms.txt` validator & generator**, **25-bot AI crawler checker**, **CC-BY-4.0 80-site AI readiness benchmark datasets**, and dated product comparison tables.
 
-WorthTable publishes bilingual (EN / ZH) buying guides, side-by-side comparison matrices, empirical AI-readiness benchmarks, and a free edge-powered **GEO / AEO (Generative & Answer Engine Optimization) Workbench** backed by dated primary official sources.
+> **中文简介（WorthTable · `worthtable.com`）**：面向站长与开发者的 **免费免登录 GEO / AEO 与 AI 搜索可读性检测工具**（支持 `/llms.txt` 验真与生成、25 项全球/国内 AI 爬虫 `robots.txt` 与 WAF 穿透检测、离线 HTML 零上传体检、双站对比与 `.ics` 复检提醒）、**80 个国内外头部科技官网 AI 可读性 CC-BY-4.0 公开数据集**，以及零依赖 MIT **GitHub Marketplace CI 契约检查 Action（`uses: wzm111/worthtable@v1`）**。
 
-> **Note:** This repository hosts open benchmark datasets (`CC-BY-4.0`), a zero-dependency MIT **AI Discovery Contract GitHub Action / CLI**, an installable `worthtable-data` Agent Skill, copy-paste `robots.txt` / `llms.txt` templates, and public Issue forms. No registration or payment is required to use the online tools or open read-only endpoints.
+> **Scope & Transparency:** WorthTable focuses on **pre-publish technical AI readiness** (whether crawlers & agents can fetch, parse, and attribute your pages) and open empirical datasets. It does **not** sell paid tiers or track post-publish brand mention rates (use it upstream alongside monitoring tools like Otterly, Peec, or Profound).
 
 ---
 
-## Pre-Deploy AI Discovery Contract GitHub Action (`MIT` · Zero Dependencies)
+## Pre-Deploy AI Discovery Contract GitHub Action (`MIT` · Zero Dependencies · [Marketplace](https://github.com/marketplace/actions/worthtable-ai-discovery-contract-check))
 
 Catch accidental `noindex` / `nosnippet`, blocked AI search crawlers (`OAI-SearchBot`, `PerplexityBot`, `Claude-SearchBot`, `Googlebot`), invalid `/llms.txt`, broken JSON-LD, missing `Accept: text/markdown` negotiation, or tampered RFC v0.2.0 `agent-skills` SHA-256 digests right inside pull requests.
 
