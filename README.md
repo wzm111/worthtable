@@ -1,5 +1,6 @@
 # WorthTable — Free, No-Login GEO & AEO Checker, `llms.txt` Validator, Open Datasets & CI Action
 
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-What%20AI%20Sees%20v0.1.0-174d3c?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/lhjdbjppfbdkhdhenjjbkgihffehabif)
 [![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-WorthTable%20AI%20Check%20v1-174d3c?logo=github)](https://github.com/marketplace/actions/worthtable-ai-discovery-contract-check)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25648854.svg)](https://doi.org/10.5281/zenodo.25648854)
 [![WorthTable GEO Score](https://worthtable.com/api/badge.svg?url=https%3A%2F%2Fworthtable.com%2F)](https://worthtable.com/tools/geo-checker/#url=https%3A%2F%2Fworthtable.com%2F)
@@ -8,7 +9,7 @@
 
 Official public repository for **[WorthTable (`worthtable.com`)](https://worthtable.com/)** — a **100% free, no-login** bilingual (EN / 中文) **GEO / AEO (AI Search Readiness) Checker**, **`llms.txt` validator & generator**, **25-bot AI crawler checker**, **CC-BY-4.0 80-site AI readiness benchmark datasets**, and dated product comparison tables.
 
-> **中文简介（WorthTable · `worthtable.com`）**：面向站长与开发者的 **免费免登录 GEO / AEO 与 AI 搜索可读性检测工具**（支持 `/llms.txt` 验真与生成、25 项全球/国内 AI 爬虫 `robots.txt` 与 WAF 穿透检测、离线 HTML 零上传体检、双站对比与 `.ics` 复检提醒）、**80 个国内外头部科技官网 AI 可读性 CC-BY-4.0 公开数据集**，以及零依赖 MIT **GitHub Marketplace CI 契约检查 Action（`uses: wzm111/worthtable@v1`）**。
+> **中文简介（WorthTable · `worthtable.com`）**：面向站长与开发者的 **免费免登录 GEO / AEO 与 AI 搜索可读性检测工具**（支持 `/llms.txt` 验真与生成、25 项全球/国内 AI 爬虫 `robots.txt` 与 WAF 穿透检测、离线 HTML 零上传体检、双站对比与 `.ics` 复检提醒）、**[Chrome / Edge 官方免费浏览器插件](https://chromewebstore.google.com/detail/lhjdbjppfbdkhdhenjjbkgihffehabif)**（MV3 最小权限 0 字节上传，支持 `localhost` 与登录态页面 SPA 盲区检测）、**80 个国内外头部科技官网 AI 可读性 CC-BY-4.0 公开数据集**，以及零依赖 MIT **GitHub Marketplace CI 契约检查 Action（`uses: wzm111/worthtable@v1`）**。
 
 > **Scope & Transparency:** WorthTable focuses on **pre-publish technical AI readiness** (whether crawlers & agents can fetch, parse, and attribute your pages) and open empirical datasets. It does **not** sell paid tiers or track post-publish brand mention rates (use it upstream alongside monitoring tools like Otterly, Peec, or Profound).
 
@@ -67,8 +68,11 @@ Want Claude Code, Codex, Cursor, or another Agent Skills-compatible assistant to
 
 ---
 
-## Free Online Tools & Open Reports
+## Free Online Tools, Chrome Extension & Open Reports
 
+- **Chrome & Edge Extension (`$0` · MV3 · 0 Bytes Uploaded)**: [WorthTable — What AI Sees & GEO/AEO Inspector](https://chromewebstore.google.com/detail/lhjdbjppfbdkhdhenjjbkgihffehabif)
+  - Inspect `localhost`, staging, and logged-in pages offline (`activeTab` + `scripting` only — zero browsing history or server uploads)
+  - Compare raw static HTML vs. rendered DOM to expose SPA blind spots, inspect same-origin `robots.txt` / `/llms.txt`, and jump 1-click to live WAF & Markdown probing
 - **Full GEO & AEO Checker Workbench**: https://worthtable.com/tools/geo-checker/ ([中文版](https://worthtable.com/zh/tools/geo-checker/))
   - RFC 9309 `robots.txt` parsing across 25+ global & regional AI/search crawlers
   - HTML bloat, JS-shell / hydration & 2 MiB Googlebot truncation diagnostics
@@ -231,6 +235,7 @@ Every published specification on WorthTable requires a verifiable, dated first-p
 
 > **收录审核红线**：所有投稿均须经过**站点权威度与内容质量初审 + 人工终审**后方可发布。缺乏真实产品主体、无公开定价/文档、低权重或低质量推广站、纯软文及无法提供一手官网出处的投稿将**直接审核不通过**。
 
+- **Chrome / Edge 官方免费插件（What AI Sees & GEO 体检）**：https://chromewebstore.google.com/detail/lhjdbjppfbdkhdhenjjbkgihffehabif（MV3 最小权限 0 上传，支持 `localhost` 与登录态页 SPA 盲区检测）
 - **免费在线 GEO / AEO 检测工作台（免登录）**：https://worthtable.com/zh/tools/geo-checker/
 - **免费 `/llms.txt` 专项检测与生成器**：https://worthtable.com/zh/tools/llms-txt-checker/
 - **免费 25 爬虫 `robots.txt` 专项检测**：https://worthtable.com/zh/tools/ai-crawler-checker/
